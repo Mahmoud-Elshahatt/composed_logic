@@ -23,6 +23,7 @@ When you type in the search box, the search controller waits until you pause, ge
 
 ## Why this way?
 
+- The ViewModel isn't overloaded. It only exposes the state and the controllers, so it stays small as the screen grows.
 - Each feature can be read and changed on its own.
 - Controllers can be tested without a ViewModel.
 - Unfinished features can be simple stubs until you need them.
